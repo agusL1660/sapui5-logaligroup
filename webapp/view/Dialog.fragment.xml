@@ -1,0 +1,11 @@
+<core:FragmentDefinition  xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Dialog id="_IDGenDialog" title="Hello">
+        <content>
+            <core:Icon id="_IDGenIcon" src="sap-icon://hello-world" size="10rem"/>
+        </content>
+        <beginButton>
+            <Button id="_IDGenButton1" text="Close" press=".onCloseDialog"/>
+        </beginButton>
+    </Dialog>
+</core:FragmentDefinition>

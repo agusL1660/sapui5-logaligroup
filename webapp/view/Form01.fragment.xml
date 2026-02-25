@@ -1,0 +1,13 @@
+<core:FragmentDefinition  xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core">
+    <Panel id="_IDGenPanel2"  class="sapUiResponsiveMargin" width="auto">
+        <f:SimpleForm id="_IDGenSimpleForm" class="sapUiResponsiveMargin" editable="true" width="auto" >
+            <f:content>
+                <Label id="_IDGenLabel1" text="{i18n>inputLabel}" labelFor="_IDGenInput2"/>
+                <Input id="_IDGenInput2" value="" valueLiveUpdate="true" width="60%"/>
+            </f:content>
+        </f:SimpleForm>
+    </Panel>
+</core:FragmentDefinition>

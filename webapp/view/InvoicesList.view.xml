@@ -1,0 +1,55 @@
+<mvc:XMLView xmlns:table="sap.ui.table" id="_IDGenXMLView1" xmlns:mvc="sap.ui.core.mvc" 
+                                xmlns:m="sap.m"
+                                xmlns="sap.m"
+                                controllerName="logaligroup.sapui5.controller.InvoicesList">
+    <Panel id="_IDGenPanel3" accessibleRole="Region" >
+        <m:headerToolbar >
+            <m:Toolbar id="_IDGenToolbar" >
+                <m:Title id="_IDGenTitle" text="{i18n>invoicesListTitle}"/>
+                <m:SearchField id="_IDGenSearchField" width="50%" search=".onFilterInvoices" placeholder="{i18n>searchPlaceholder}"></m:SearchField>
+            </m:Toolbar>
+        </m:headerToolbar>
+        <m:Table id="invoicesList" items="{path: 'invoices>/Invoices', sorter: { path: 'ShipperName' ,
+                                                            group: true}}">
+            
+            <!-- Encabezado -->
+            <m:columns>
+                <m:Column id="_IDGenColumn1" hAlign="End" 
+                                            minScreenWidth="Small"
+                                            demandPopin="true"
+                                            width="5em">
+                    <m:Text id="_IDGenText1" text="{i18n>columnQuantity}"/>
+                </m:Column>
+                <m:Column id="_IDGenColumn2" >
+                    <m:Text id="_IDGenText2" text="{i18n>columnName}"/>
+                </m:Column>
+                <m:Column id="_IDGenColumn3" >
+                    <m:Text id="_IDGenText3" text="{i18n>columnStatus}"/>
+                </m:Column>
+                <m:Column id="_IDGenColumn4" minScreenWidth="Small"
+                                            demandPopin="true">
+                    <m:Text id="_IDGenText4" text="{i18n>columnSupplier}"/>
+                </m:Column>
+                <m:Column id="_IDGenColumn5" hAlign="End">
+                    <m:Text id="_IDGenText5" text="{i18n>columnPrice}"/>
+                </m:Column>
+            </m:columns>
+
+            <!-- Items -->
+            <m:items >
+                <m:ColumnListItem id="_IDGenColumnListItem1" 
+                type="Navigation"
+                press="navigateToDetails">
+                    <m:cells>
+                        <m:ObjectNumber id="_IDGenObjectNumber1" number="{invoices>Quantity}" unit="pcs"/>
+                        <m:ObjectIdentifier id="_IDGenObjectIdentifier1" title="{invoices>ProductName}"/>
+                        <m:Text id="_IDGenText8" text="{invoices>ShipperName}"/>
+                        <m:Text id="_IDGenText7" text="{invoices>SupplierName}"/>
+                        <m:ObjectNumber id="_IDGenText9" number="{invoices>ExtendedPrice}"/>
+                    </m:cells>
+                </m:ColumnListItem>
+            </m:items>
+
+        </m:Table>
+    </Panel>
+</mvc:XMLView>

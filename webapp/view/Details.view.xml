@@ -1,0 +1,22 @@
+<mvc:View controllerName="logaligroup.sapui5.controller.Details"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+        <Page id="_IDGenPage2" title="{i18n>DetailsTitle}" showNavButton="true" navButtonPress="onNavBack">
+
+            <ObjectHeader 
+            id="_IDGenObjectHeader" 
+            title="{invoices>ProductName}"
+            responsive="true"
+            fullScreenOptimized="true">
+            <attributes>
+                <ObjectAttribute id="_IDGenObjectAttribute2" title="Quantity" text="{invoices>Quantity}" />
+                <ObjectAttribute id="_IDGenObjectAttribute3" title="Unit Price" text="{invoices>ExtendedPrice}" />
+                <ObjectAttribute id="_IDGenObjectAttribute5" title="Supplier" text="{invoices>ShipperName}" />
+                <ObjectAttribute id="_IDGenObjectAttribute6" title="Shipped Date" text="{invoices>ShippedDate}" />
+            </attributes>
+        </ObjectHeader>
+
+        </Page>
+</mvc:View>
